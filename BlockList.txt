@@ -70,7 +70,14 @@
 
 
 ## IP-addresses as detected by network engineers - failed VPN login attempts, SaaS & FaaS controls.
-# SaaS & FaaS-Controle november 2026 #
+# SaaS & FaaS-Controle December 2026 #
+
+151.243.18.86
+198.44.29.226
+96.62.217.0/24
+87.58.199.41
+31.57.24.0/24
+
 132.243.231.157
 87.120.244.80
 135.136.36.65
